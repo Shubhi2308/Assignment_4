@@ -1,0 +1,101 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;  
+}
+
+header {
+    background-image: url("images/banner.jpg");
+    background-position: center;   
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Playwrite CA', cursive;
+}
+nav {
+    margin-top: 5px;
+    background-color:black
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+    font-family: 'Michroma';
+}
+
+nav a:hover {
+    background-color: rgb(46, 41, 41);
+}
+
+.hero {
+    margin-top: 5px;
+}
+.hero img{
+    height: 700px;    
+    margin: 0 auto;  
+}
+
+.main-section {
+    padding: 50px 20px;
+}
+
+.brand-title {
+    font-family: 'Playwrite CA', cursive;
+    font-size: 2.3rem;
+  }
+
+.about-text {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+.card {
+border: 2px solid black;
+width: 90%;     
+margin: 15px;   
+
+}
+
+.card:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); 
+    cursor: pointer;
+  }
+
+.card img{
+    height: 300px;
+    padding: 2px;
+    border-radius: 8px;
+}
+
+.card h5{
+    font-family: 'Michroma',cursive;
+}
+
+footer {
+    background-color: #222;
+    color: #ddd;
+    padding: 30px 0;
+  }
+  footer a {
+    color: #ddd;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  footer a:hover {
+    color: #fff;
+  }
+
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        text-align: center;
+    }
+    .main-section .row {
+        flex-direction: column;  
+        align-items: center;    
+    }
+}
